@@ -40,4 +40,4 @@ package.json        dsh.bundle / dsh.client 清单
 
 ## License
 
-MIT
+[GPL-3.0](LICENSE)
