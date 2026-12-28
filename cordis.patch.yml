@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-text-editor
+      name: '@local/dsh-text-editor'
+      config: {}

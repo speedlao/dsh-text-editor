@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace Text Editor",
+    "description": "Adds an Edit-as-text action to the right sidebar's workspace file preview: open any text file in a modal editor, save it back to the workspace with conflict detection, and let the preview reload the saved content.",
+    "detail": "docs/DETAIL.md"
+  }
+}
